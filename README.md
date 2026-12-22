@@ -35,7 +35,7 @@ As evidências visuais das citações estão na pasta `/evidencias` (prints do c
 | **Como começar a aplicar na prática?** | Roadmap de 30 dias em 4 fases: (1) Ingestão e mapeamento de APIs/licenças; (2) *Showback*, alertas de 80%/100% e *AI Investment Council*; (3) Limpeza de licenças, roteamento, *caching* e *batch*; (4) Métricas de valor (*Cacc*), previsão dinâmica e *circuit breakers*. | Citações `[1]` a `[10]` no chat (ver print `evidencias/pergunta-6.png`) |
 
 ## 5. Link do Notebook Compartilhado
-* **Gemini Notebook:** `[https://notebook.google.com/notebook/43ee9d11-8374-42c6-85a9-882b5d0650ef]`
+* **Gemini Notebook:** https://notebook.google.com/notebook/43ee9d11-8374-42c6-85a9-882b5d0650ef
 
 ## 6. Materiais Gerados no Estúdio
 Os arquivos abaixo foram exportados do painel **Estúdio** do notebook e incluídos neste repositório:
