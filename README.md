@@ -43,5 +43,5 @@ Os arquivos abaixo foram exportados do painel **Estúdio** do notebook e incluí
 * [Mapa Mental — Tokenomics e AI FinOps (PNG)](materiais/NotebookLM%20Mind%20Map.png)
 * [Apresentação de slides — FinOps e Economia Agêntica (PDF)](materiais/FinOps_e_a_Economia_Agêntica.pdf)
 * [Resumo em Áudio — FinOps, Tokenomics e a economia agêntica (M4A)](materiais/FinOps_Tokenomics_e_a_economia_agêntica.m4a)
-* [Prints do chat com as citações (pasta evidências)](evidências/)
+* [Prints do chat com as citações (pasta evidências)](evidencias/)
 
