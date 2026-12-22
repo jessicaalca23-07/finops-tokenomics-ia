@@ -40,7 +40,7 @@ As evidências visuais das citações estão na pasta `/evidencias` (prints do c
 ## 6. Materiais Gerados no Estúdio
 Os arquivos abaixo foram exportados do painel **Estúdio** do notebook e incluídos neste repositório:
 
-* materiais/mapa-mental-tokenomics-ai-finops.png — Mapa Mental (*Tokenomics e AI FinOps*)
-* `materiais/slides-finops-economia-agentica.pdf` — Apresentação de slides (*FinOps e a Economia Agêntica*)
-* `materiais/audio-finops-tokenomics-economia-agentica.mp3` *(opcional)* — Resumo em Áudio (14:45)
-* `evidencias/` — Prints do chat mostrando as respostas e os números das citações `[1]`, `[2]`, etc.
+* [Mapa Mental — Tokenomics e AI FinOps (PNG)](materiais/mapa-mental-tokenomics-ai-finops.png)
+* [Apresentação de slides — FinOps e Economia Agêntica (PDF)](materiais/slides-finops-economia-agentica.pdf)
+* [Resumo em Áudio — FinOps, Tokenomics e a economia agêntica (MP3)](materiais/audio-finops-tokenomics-economia-agentica.mp3) *(opcional)*
+* [Prints do chat com as citações (pasta evidências)](evidências/)
